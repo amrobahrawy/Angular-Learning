@@ -1,0 +1,9 @@
+<app-card>
+<article>
+<h2>{{task.title}}</h2>
+<time>{{task.dueDate | date: 'fullDate' }}</time> <!-- the | is called a "pipe" provided by angular to manually change the appearance of something or format it -->
+<p>{{task.summary}}</p>
+<p class="actions"></p>
+<button (click)="onCompleteTask()">Complete</button>
+</article>
+</app-card>
